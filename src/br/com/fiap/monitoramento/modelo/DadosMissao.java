@@ -12,6 +12,7 @@ public class DadosMissao {
         this.setNumeroTripulantes(numeroTripulantes);
         this.nivelCombustivel = 100.0;
         this.trajetoria = "Aguardando definição"; // Valor inicial
+        this.coordenadas = "Aguardando sincronização de GPS";
     }
 
     public String getCoordenadas(String tentativaSenha) {
